@@ -23,4 +23,4 @@ log = "0.4.18"
 path-clean = "1.0.1"
 random-manager = "0.0.5"
 tokio = { version = "1.28.2", features = ["full"] }
-walkdir = "2.3.3"
+walkdir = "3.1.1"
